@@ -221,3 +221,38 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local agent plans and instructions
+[Aa][Gg][Ee][Nn][Tt].[Mm][Dd]
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]
+
+# Local browser test artifacts
+.playwright-cli/
+
+# Per-case coordination files next to custom SQLite databases
+.case-locks/
+
+# Local databases and SQLite sidecars
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-*
+*.sqlite3-*
+*.db-*
+
+# Reproducible run output and archived experiments
+/reports/
+/output/
+/playwright-report/
+/test-results/
+node_modules/
+
+# Local tools, operating system files and credentials
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.codex/
+.env.*
+!.env.example
+!.env.*.example
